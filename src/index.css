@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #2563EB;
+  --color-primary-hover: #1D4ED8;
+  --color-sidebar: #172554;
+  --color-sidebar-text: #DBEAFE;
+  --color-workspace: #F5F7FB;
+  --color-surface: #FFFFFF;
+  --color-subtle: #F8FAFC;
+  --color-ink: #172033;
+  --color-muted: #64748B;
+  --color-disabled: #94A3B8;
+  --color-border: #E2E8F0;
+  --color-border-subtle: #F1F5F9;
+  --color-success: #16A34A;
+  --color-warning: #D97706;
+  --color-warning-fill: #F59E0B;
+  --color-error: #DC2626;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    color: #172033;
+    background-color: #F5F7FB;
+    font-size: 13px;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-sans);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #172033 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-full {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  @page {
+    margin: 12mm;
+    size: A4 landscape;
+  }
+}

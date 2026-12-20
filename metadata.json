@@ -1,0 +1,6 @@
+{
+  "name": "PayTamil",
+  "description": "Combined Payroll and Business Finance Management application for small and medium-sized businesses in INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
